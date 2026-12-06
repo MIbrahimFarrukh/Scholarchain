@@ -9,7 +9,7 @@ Built solo for the **Team1 Pakistan Basecamp Hackathon** (GIKI, November 2026).
 | | |
 |---|---|
 | 🎥 **Demo video** | [add your video link here] |
-| 🌐 **Live app** | `https://[your-github-username].github.io/scholarchain/` |
+| 🌐 **Live app** | [mibrahimfarrukh.github.io/Scholarchain](https://mibrahimfarrukh.github.io/Scholarchain/) |
 | 📜 **Contract (Avalanche Fuji testnet)** | [`0xCD89baE7dE4C91B9F5985802FB3C97ae161c1229`](https://testnet.snowtrace.io/address/0xCD89baE7dE4C91B9F5985802FB3C97ae161c1229) |
 | ⛓️ **Network** | Avalanche C-Chain, Fuji testnet (chain ID 43113) |
 
